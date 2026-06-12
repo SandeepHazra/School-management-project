@@ -1,0 +1,14 @@
+{
+    "Students": [
+        {
+            "name": "Sandeep",
+            "age": 20,
+            "email": "Sandeep@gmail.com",
+            "roll_no": "1",
+            "grades": {
+                "Mathematics ": 90.0
+            }
+        }
+    ],
+    "Teachers": []
+}
